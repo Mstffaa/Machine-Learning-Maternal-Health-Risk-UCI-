@@ -1,0 +1,4 @@
+Model,F1-Macro (Baseline),F1-Macro (Optimized),Balanced Acc (Baseline),Balanced Acc (Optimized),CV F1-Macro Mean+-Std,Inference Time (s)
+KNN,0.5495,0.5675,0.5352,0.5585,0.5838 +- 0.0292,0.00267
+Naive Bayes,0.563,0.563,0.5642,0.5642,0.5433 +- 0.0352,0.00079
+SVM,0.5678,0.5975,0.5652,0.601,0.5936 +- 0.0355,0.00465

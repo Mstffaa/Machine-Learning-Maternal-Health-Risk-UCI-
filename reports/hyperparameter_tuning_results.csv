@@ -1,0 +1,4 @@
+Model,Best Params,Best CV F1-Macro,Tuning Time (s)
+KNN,"{'metric': 'euclidean', 'n_neighbors': 7, 'weights': 'uniform'}",0.5838,7.9
+Naive Bayes,{'var_smoothing': np.float64(0.1)},0.5433,0.35
+SVM,"{'C': 0.1, 'gamma': 'scale', 'kernel': 'rbf'}",0.5936,6.62

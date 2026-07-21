@@ -1,0 +1,74 @@
+[
+  {
+    "Fitur":"Age",
+    "Tipe Data":"int64",
+    "Missing Value":0,
+    "Nilai Unik":50,
+    "Min":10,
+    "Max":70
+  },
+  {
+    "Fitur":"SystolicBP",
+    "Tipe Data":"int64",
+    "Missing Value":0,
+    "Nilai Unik":19,
+    "Min":70,
+    "Max":160
+  },
+  {
+    "Fitur":"DiastolicBP",
+    "Tipe Data":"int64",
+    "Missing Value":0,
+    "Nilai Unik":16,
+    "Min":49,
+    "Max":100
+  },
+  {
+    "Fitur":"BS",
+    "Tipe Data":"float64",
+    "Missing Value":0,
+    "Nilai Unik":29,
+    "Min":6.0,
+    "Max":19.0
+  },
+  {
+    "Fitur":"BodyTemp",
+    "Tipe Data":"float64",
+    "Missing Value":0,
+    "Nilai Unik":8,
+    "Min":98.0,
+    "Max":103.0
+  },
+  {
+    "Fitur":"HeartRate",
+    "Tipe Data":"int64",
+    "Missing Value":0,
+    "Nilai Unik":16,
+    "Min":7,
+    "Max":90
+  },
+  {
+    "Fitur":"PulsePressure",
+    "Tipe Data":"int64",
+    "Missing Value":0,
+    "Nilai Unik":23,
+    "Min":8,
+    "Max":75
+  },
+  {
+    "Fitur":"MAP",
+    "Tipe Data":"float64",
+    "Missing Value":0,
+    "Nilai Unik":37,
+    "Min":56.67,
+    "Max":120.0
+  },
+  {
+    "Fitur":"RiskLevel",
+    "Tipe Data":"object",
+    "Missing Value":0,
+    "Nilai Unik":3,
+    "Min":"-",
+    "Max":"-"
+  }
+]

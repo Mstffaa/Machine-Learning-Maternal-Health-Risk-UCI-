@@ -1,0 +1,6 @@
+Model,Accuracy,Balanced Accuracy,Precision Macro,Recall Macro,F1 Macro,Recall High Risk
+KNN,0.5714,0.5352,0.5843,0.5352,0.5495,0.5652
+Naive Bayes,0.5934,0.5642,0.5634,0.5642,0.563,0.6522
+SVM,0.6264,0.5652,0.5747,0.5652,0.5678,0.7391
+Decision Tree,0.7143,0.6057,0.6692,0.6057,0.5959,0.6957
+Random Forest,0.6374,0.5635,0.5476,0.5635,0.5508,0.7391
